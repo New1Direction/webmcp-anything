@@ -1,5 +1,7 @@
 # WMCP Worker
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-new1direction-webmcp-anything-7ea654cb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-new1direction-webmcp-anything-7ea654cb)
+
 The Cloudflare Worker exposes URL-to-tool extraction, an MCP server, provider proxies, and related public pages. REST and URL-based MCP share the extraction and execution core in `src/engine.ts`.
 
 ## Local development
